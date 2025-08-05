@@ -1,0 +1,17 @@
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\bin\Debug\net9.0\NugetSerializarAtributosC#.exe
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\bin\Debug\net9.0\NugetSerializarAtributosC#.deps.json
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\bin\Debug\net9.0\NugetSerializarAtributosC#.runtimeconfig.json
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\bin\Debug\net9.0\NugetSerializarAtributosC#.dll
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\bin\Debug\net9.0\NugetSerializarAtributosC#.pdb
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.csproj.AssemblyReference.cache
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.AssemblyInfoInputs.cache
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.AssemblyInfo.cs
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.csproj.CoreCompileInputs.cache
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSer.951E8417.Up2Date
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.dll
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\refint\NugetSerializarAtributosC#.dll
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.pdb
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\NugetSerializarAtributosC#.genruntimeconfig.cache
+C:\_GitHub\Dio\GFT-Start7\NugetSerializarAtributosC#\obj\Debug\net9.0\ref\NugetSerializarAtributosC#.dll
